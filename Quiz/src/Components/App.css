@@ -1,0 +1,36 @@
+.Q1 {
+    width: 150px;
+    height: 40px;
+    border-radius: 10px;
+    background-color: rgb(126, 64, 184);
+    color: rgb(216, 220, 237);
+  
+}
+
+.Next{
+     position: fixed;
+     width: 80px;
+     height: 30px;
+     border-radius: 10px;
+     right: 40%;
+     transition: 1s;
+}
+.Previous{
+     position: fixed;
+     width: 85px;
+     height: 30px;
+     border-radius: 10px;
+     left: 42%;
+       transition: 1s;
+}
+.Next:hover{
+    background-color: rgb(204, 198, 198);
+    transform: scale(1.03);
+}
+.Previous:hover{
+    background-color: rgb(204, 198, 198);
+    transform: scale(1.03);
+}
+.Q1:hover{
+background-color: rgb(96, 32, 156);
+}
